@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://ehonnakagawa-lang.github.io/makiko-nakagawa-voice
+Sitemap: https://ehonnakagawa-lang.github.io/makiko-nakagawa-voice/sitemap.xml
